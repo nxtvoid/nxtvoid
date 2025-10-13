@@ -1,4 +1,4 @@
-![GitHub Readme Banne](https://github.com/nxtvoid/nxtvoid/assets/101532359/9d8efa9e-098f-4911-8709-c74985ad406f)
+![GitHub Readme Banne](https://github.com/user-attachments/assets/48009d9a-4cb4-465f-9506-370490bc4d4b)
 
 ## 👋Sobre mí
 
