@@ -1,10 +1,5 @@
 ![GitHub Readme Banne](https://github.com/user-attachments/assets/48009d9a-4cb4-465f-9506-370490bc4d4b)
 
-## 👋Sobre mí
-
--🔭 Actualmente, estoy trabajando en mejorar mis **habilidades de frontend**.<br/>-🌱 Actualmente estoy aprendiendo **NextJS**.<br/>-💻 Estoy interesado en colaborar en **proyectos de código abierto**.<br/><br/>
-[![](https://visitcount.itsvg.in/api?id=nxtvoid&icon=0&color=0)](https://visitcount.itsvg.in)
-
 ## ⚙Tecnologías
 
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) 
