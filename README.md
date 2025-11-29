@@ -1,6 +1,6 @@
 ![GitHub Readme Banne](https://github.com/user-attachments/assets/48009d9a-4cb4-465f-9506-370490bc4d4b)
 
-## ⚙Tecnologías
+## ⚙ Technologies
 
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) 
 ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) 
